@@ -59,6 +59,10 @@ npm start
 - Better AI suggestions
 - Cloud resume storage
 
+  ## Live Demo
+
+https://resume-builder-beta-wheat.vercel.app/
+
 ## Author
 
 Nithyapriya B N
